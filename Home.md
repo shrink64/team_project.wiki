@@ -16,3 +16,7 @@ Welcome to the team_project wiki!
 
 広島大学4年 高木拓朗
 ウーホホホウホゥ⤵
+
+
+琉球大学 3年　安田亮
+ゴリラたちの飼育員です。
